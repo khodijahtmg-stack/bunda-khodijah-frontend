@@ -1,0 +1,29 @@
+/* Mengatur font default ke Inter */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7fafc; /* Latar belakang abu-abu muda */
+}
+/* Custom styles untuk tombol agar lebih menarik */
+.btn {
+    @apply font-semibold py-2 px-4 rounded-lg shadow transition duration-300 ease-in-out;
+}
+.btn-primary {
+    @apply bg-teal-600 text-white hover:bg-teal-700;
+}
+.btn-secondary {
+    @apply bg-gray-200 text-gray-700 hover:bg-gray-300;
+}
+/* Animasi loading sederhana */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+.spinner {
+    display: inline-block;
+    width: 1.25rem; /* 20px */
+    height: 1.25rem; /* 20px */
+    border: 3px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    border-top-color: #ffffff;
+    animation: spin 1s ease-in-out infinite;
+    margin-right: 0.5rem; /* 8px */
+}
